@@ -1,0 +1,33 @@
+# Alkyne Ventures — ready to deploy
+
+This folder is your complete website, ready to upload. Do NOT rename anything —
+the filenames must stay exactly as they are (all lowercase).
+
+## What's in here
+- index.html ............ your website (homepage)
+- hero.webp ............. desktop hero image
+- hero-mobile.webp ...... phone hero image (loads automatically on small screens)
+- trade-band.webp ....... desktop mid-page image
+- trade-band-mobile.webp  phone mid-page image
+- og-image.webp ........ social-share preview card
+- logo.webp ............ logo used by search engines
+
+## Publish it (quick version)
+1. GitHub: create a free account → New repository → name it "alkyne-website" →
+   Public → Create.
+2. In the repo: Add file → Upload files → drag in EVERYTHING from this folder →
+   Commit changes.
+3. Vercel: sign up with GitHub → Add New → Project → Import "alkyne-website" →
+   leave all settings as-is → Deploy.
+4. Your site is live at a free .vercel.app address in about a minute.
+5. To use www.alkyne.co: Vercel project → Settings → Domains → add alkyne.co and
+   www.alkyne.co → copy the DNS records Vercel gives you → paste them into your
+   domain provider's DNS settings → wait for the green checkmark.
+
+## Updating later
+Change a file? Just re-upload it to the GitHub repo (Add file → Upload files →
+Commit). Vercel republishes automatically within a minute.
+
+## If images don't show after publishing
+It's almost always a filename mismatch. Every filename is lowercase here — keep it
+that way when uploading. Vercel treats "Hero.webp" and "hero.webp" as different files.
